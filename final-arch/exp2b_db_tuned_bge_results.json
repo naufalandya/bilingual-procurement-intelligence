@@ -1,0 +1,329 @@
+{
+  "run_id": "bgerun_bfe16569ff3e",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "backbone": "Ollama bge-m3:latest (dim=1024, $0)",
+  "database_triplets": {
+    "train": 3473,
+    "val": 640,
+    "sources": {
+      "synthetic_hospitality": 4111,
+      "hitl_db": 2
+    }
+  },
+  "embedding_cache": {
+    "pg16_hits": 1560,
+    "newly_embedded": 0,
+    "wall_s": 0.18
+  },
+  "training": {
+    "epochs": 30,
+    "best_epoch": 10,
+    "batch_size": 128,
+    "train_time_ms": 16496.77,
+    "peak_vram_mb": 51.79,
+    "model_size_mb": 4.01,
+    "loss_curve": [
+      {
+        "epoch": 1,
+        "train_loss": 0.4133,
+        "val_auc": 0.7999,
+        "val_margin": 0.2598,
+        "val_acc_pct": 75.23
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.1651,
+        "val_auc": 0.8279,
+        "val_margin": 0.3185,
+        "val_acc_pct": 75.55
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.1436,
+        "val_auc": 0.8508,
+        "val_margin": 0.368,
+        "val_acc_pct": 77.97
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.1399,
+        "val_auc": 0.8453,
+        "val_margin": 0.3557,
+        "val_acc_pct": 76.72
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.1356,
+        "val_auc": 0.8519,
+        "val_margin": 0.3632,
+        "val_acc_pct": 77.73
+      },
+      {
+        "epoch": 25,
+        "train_loss": 0.1336,
+        "val_auc": 0.8499,
+        "val_margin": 0.3647,
+        "val_acc_pct": 76.95
+      },
+      {
+        "epoch": 30,
+        "train_loss": 0.134,
+        "val_auc": 0.85,
+        "val_margin": 0.3658,
+        "val_acc_pct": 77.27
+      }
+    ]
+  },
+  "val_split_unseen_families": {
+    "raw_bge_m3": {
+      "roc_auc": 0.7197,
+      "mean_pos_cos": 0.7435,
+      "min_pos_cos": 0.379,
+      "mean_neg_cos": 0.6285,
+      "max_neg_cos": 0.9715,
+      "separation_margin": 0.115,
+      "optimal_threshold": 0.605,
+      "optimal_accuracy_pct": 67.89,
+      "optimal_pos_recall_pct": 83.59,
+      "optimal_hard_neg_fpr_pct": 47.81,
+      "at_085_pos_recall_pct": 28.75,
+      "at_085_hard_neg_fpr_pct": 7.19
+    },
+    "tuned_db_adapter": {
+      "roc_auc": 0.8508,
+      "mean_pos_cos": 0.7157,
+      "min_pos_cos": 0.0896,
+      "mean_neg_cos": 0.3476,
+      "max_neg_cos": 0.9819,
+      "separation_margin": 0.368,
+      "optimal_threshold": 0.64,
+      "optimal_accuracy_pct": 77.97,
+      "optimal_pos_recall_pct": 70.62,
+      "optimal_hard_neg_fpr_pct": 14.69,
+      "at_085_pos_recall_pct": 37.03,
+      "at_085_hard_neg_fpr_pct": 1.88
+    }
+  },
+  "official_30_zero_leakage_gate": {
+    "raw_bge_m3": {
+      "roc_auc": 1.0,
+      "mean_pos_cos": 0.9789,
+      "min_pos_cos": 0.938,
+      "mean_neg_cos": 0.8285,
+      "max_neg_cos": 0.9266,
+      "separation_margin": 0.1504,
+      "optimal_threshold": 0.93,
+      "optimal_accuracy_pct": 100.0,
+      "optimal_pos_recall_pct": 100.0,
+      "optimal_hard_neg_fpr_pct": 0.0,
+      "at_085_pos_recall_pct": 100.0,
+      "at_085_hard_neg_fpr_pct": 46.67
+    },
+    "tuned_db_adapter": {
+      "roc_auc": 1.0,
+      "mean_pos_cos": 0.9564,
+      "min_pos_cos": 0.8756,
+      "mean_neg_cos": 0.2832,
+      "max_neg_cos": 0.6642,
+      "separation_margin": 0.6732,
+      "optimal_threshold": 0.665,
+      "optimal_accuracy_pct": 100.0,
+      "optimal_pos_recall_pct": 100.0,
+      "optimal_hard_neg_fpr_pct": 0.0,
+      "at_085_pos_recall_pct": 100.0,
+      "at_085_hard_neg_fpr_pct": 0.0,
+      "pos_details": [
+        {
+          "label": "Case 1",
+          "cos": 0.9291
+        },
+        {
+          "label": "Case 2",
+          "cos": 0.9379
+        },
+        {
+          "label": "Case 3",
+          "cos": 0.8922
+        },
+        {
+          "label": "Case 6",
+          "cos": 0.9983
+        },
+        {
+          "label": "Case 7",
+          "cos": 0.9876
+        },
+        {
+          "label": "Case 8",
+          "cos": 0.9855
+        },
+        {
+          "label": "Case 13",
+          "cos": 0.9672
+        },
+        {
+          "label": "Case 20",
+          "cos": 0.9925
+        },
+        {
+          "label": "Case 22",
+          "cos": 0.9981
+        },
+        {
+          "label": "Case 29",
+          "cos": 0.8756
+        }
+      ],
+      "neg_details": [
+        {
+          "label": "Case 9 Beer 330 vs 620",
+          "cos": 0.0914
+        },
+        {
+          "label": "Case 10 Pocari can vs PET",
+          "cos": 0.4322
+        },
+        {
+          "label": "Case 23 Water galon brand",
+          "cos": 0.6642
+        },
+        {
+          "label": "Case 25 Rice cultivar",
+          "cos": 0.327
+        },
+        {
+          "label": "Soy Manis vs Asin",
+          "cos": -0.2743
+        },
+        {
+          "label": "UHT vs SKM",
+          "cos": 0.4975
+        },
+        {
+          "label": "EVOO vs Pomace",
+          "cos": 0.5422
+        },
+        {
+          "label": "Arabica vs Robusta",
+          "cos": 0.4603
+        },
+        {
+          "label": "Whole vs Ground",
+          "cos": -0.1802
+        },
+        {
+          "label": "Breast vs Thigh",
+          "cos": 0.1882
+        },
+        {
+          "label": "Tenderloin vs Striploin",
+          "cos": 0.5591
+        },
+        {
+          "label": "Sparkling vs Still",
+          "cos": 0.2716
+        },
+        {
+          "label": "Regular vs Zero",
+          "cos": 0.374
+        },
+        {
+          "label": "Cup 8oz vs 12oz",
+          "cos": -0.0056
+        },
+        {
+          "label": "Towel 600 vs 300gsm",
+          "cos": 0.3005
+        }
+      ]
+    }
+  },
+  "router_catalog_smoke_gate": {
+    "passed": 9,
+    "total": 9,
+    "accuracy_pct": 100.0,
+    "details": [
+      {
+        "label": "Honey EN<->ID",
+        "expected": 1,
+        "pred": 1,
+        "ok": true,
+        "raw_bge_cos": 0.6818,
+        "tuned_cos": 0.6057
+      },
+      {
+        "label": "Sugar EN<->ID",
+        "expected": 1,
+        "pred": 1,
+        "ok": true,
+        "raw_bge_cos": 0.6753,
+        "tuned_cos": 0.5105
+      },
+      {
+        "label": "Oil EN<->ID",
+        "expected": 1,
+        "pred": 1,
+        "ok": true,
+        "raw_bge_cos": 0.7222,
+        "tuned_cos": 0.772
+      },
+      {
+        "label": "Dish soap EN<->ID",
+        "expected": 1,
+        "pred": 1,
+        "ok": true,
+        "raw_bge_cos": 0.6572,
+        "tuned_cos": 0.6849
+      },
+      {
+        "label": "Garlic EN<->ID",
+        "expected": 1,
+        "pred": 1,
+        "ok": true,
+        "raw_bge_cos": 0.6795,
+        "tuned_cos": 0.4476
+      },
+      {
+        "label": "Chicken trap",
+        "expected": 0,
+        "pred": 0,
+        "ok": true,
+        "raw_bge_cos": 0.627,
+        "tuned_cos": 0.179
+      },
+      {
+        "label": "Soy trap",
+        "expected": 0,
+        "pred": 0,
+        "ok": true,
+        "raw_bge_cos": 0.6212,
+        "tuned_cos": -0.1569
+      },
+      {
+        "label": "Milk trap",
+        "expected": 0,
+        "pred": 0,
+        "ok": true,
+        "raw_bge_cos": 0.5951,
+        "tuned_cos": 0.1322
+      },
+      {
+        "label": "Beer trap",
+        "expected": 0,
+        "pred": 0,
+        "ok": true,
+        "raw_bge_cos": 0.7536,
+        "tuned_cos": 0.1008
+      }
+    ]
+  },
+  "safety_gates": {
+    "val_ok": true,
+    "official_ok": true,
+    "catalog_ok": true,
+    "all_passed": true,
+    "promoted_to_active": true,
+    "active_checkpoint": "D:\\Work\\BUYAMIA\\interview\\final-arch\\models\\bge_m3_contrastive_adapter_rtx4050.pt",
+    "versioned_checkpoint": "D:\\Work\\BUYAMIA\\interview\\final-arch\\models\\bge_m3_db_adapter_bgerun_bfe16569ff3e.pt"
+  }
+}
